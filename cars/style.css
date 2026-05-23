@@ -1,0 +1,114 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#a8e0d0;
+}
+
+/* HEADER */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#1e8b7a;
+}
+
+nav a{
+margin-left:30px;
+text-decoration:none;
+color:#333;
+font-weight:500;
+}
+
+/* HERO SECTION */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:50px 80px;
+}
+
+.hero-text{
+max-width:400px;
+}
+
+.booking{
+color:#444;
+margin-bottom:10px;
+font-weight:bold;
+}
+
+.hero-text h1{
+font-size:48px;
+line-height:1.2;
+margin-bottom:20px;
+}
+
+.btn{
+padding:12px 28px;
+background:#00a67d;
+border:none;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+.btn:hover{
+background:#008c6a;
+}
+
+/* CAR IMAGE */
+
+.hero-image{
+position:relative;
+}
+
+.hero-image img{
+width:500px;
+margin-top: -70%;
+}
+
+.big-title{
+position:absolute;
+top:-40px;
+left:40px;
+font-size:100px;
+color:white;
+opacity:0.5;
+font-weight:bold;
+}
+
+/* FEATURES */
+
+.features{
+display:flex;
+justify-content:center;
+gap:80px;
+padding:40px;
+}
+
+.feature{
+text-align:center;
+}
+
+.feature h3{
+font-size:24px;
+color:#222;
+}
+
+.feature p{
+color:#444;
+}

@@ -1,0 +1,173 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:Poppins;
+background:#0b0b0b;
+color:white;
+}
+/* announcement */
+.announcement{
+background:#d4a373;
+text-align:center;
+padding:8px;
+font-size:14px;
+}
+/* header */
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#000;
+position:sticky;
+top:0;
+z-index:1000;
+}
+.logo{
+font-family:Playfair Display;
+font-size:26px;
+letter-spacing:3px;
+}
+nav a{
+margin:0 15px;
+text-decoration:none;
+color:white;
+transition:.3s;
+}
+nav a:hover{
+color:#d4a373;
+}
+/* hero */
+.hero{
+height:90vh;
+position:relative;
+overflow:hidden;
+background: #C68A48;
+}
+.slides img{
+width:100%;
+height:90vh;
+object-fit:cover;
+position:absolute;
+opacity:0;
+transition:1s;
+}
+.slide.active img{
+opacity:1;
+width: 30%;
+}
+.slideactive1{
+margin-left: 70%;
+}
+.hero-content{
+position:absolute;
+top:50%;
+left:10%;
+transform:translateY(-50%);
+animation:fadeUp 1.5s;
+}
+.hero-content h1{
+font-size:60px;
+font-family:Playfair Display;
+}
+.hero-content button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+background:#d4a373;
+cursor:pointer;
+transition:.3s;
+}
+.hero-content button:hover{
+transform:scale(1.1);
+}
+/* collection */
+.collection{
+padding:80px 8%;
+text-align:center;
+}
+.collection-grid{
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+}
+.circle img{
+width:160px;
+height:160px;
+border-radius:50%;
+object-fit:cover;
+transition:0.4s;
+background:#627052;
+}
+.circle:hover img{
+transform:scale(1.15);
+}
+/* products */
+.products{
+padding:80px 8%;
+text-align:center;
+}
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+.product{
+background:#111;
+padding:20px;
+border-radius:10px;
+transition:.4s;
+}
+.product img{
+width:100%;
+border-radius:10px;
+transition:.4s;
+background: #d4a373;
+}
+.product:hover img{
+transform:scale(1.1);
+}
+.product:hover{
+transform:translateY(-10px);
+}
+.product button{
+margin-top:10px;
+padding:10px 20px;
+border:none;
+background:#d4a373;
+cursor:pointer;
+}
+/* banner */
+.banner{
+padding:100px;
+text-align:center;
+background:#111;
+}
+.banner button{
+margin-top:20px;
+padding:12px 30px;
+border:none;
+background:#d4a373;
+cursor:pointer;
+}
+/* footer */
+footer{
+text-align:center;
+padding:20px;
+background:#000;
+}
+/* animation */
+@keyframes fadeUp{
+0%{
+opacity:0;
+transform:translateY(40px);
+}
+100%{
+opacity:1;
+transform:translateY(0);
+}
+}

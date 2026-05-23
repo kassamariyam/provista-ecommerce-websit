@@ -1,0 +1,195 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#5e707b;
+display:flex;
+justify-content:center;
+padding:40px;
+}
+
+.container{
+width:1000px;
+}
+
+/* HERO */
+
+.hero{
+position:relative;
+background:#000;
+border-radius:20px;
+overflow:hidden;
+padding:40px;
+margin-bottom:30px;
+}
+
+.hero-img{
+width:100%;
+border-radius:15px;
+animation:heroImage 1.5s ease forwards;
+opacity:0;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+color:white;
+margin-bottom:20px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+.title{
+position:absolute;
+top:80px;
+left:50%;
+transform:translateX(-50%);
+font-size:90px;
+color:white;
+letter-spacing:4px;
+opacity:0;
+animation:titleReveal 1.2s ease forwards;
+}
+
+.hero-info{
+position:absolute;
+bottom:40px;
+left:40px;
+color:white;
+}
+
+.hero-info span{
+position:absolute;
+right:-600px;
+bottom:0;
+}
+
+/* SERVICES */
+
+.services{
+background:#0f1d22;
+border-radius:20px;
+padding:40px;
+color:white;
+margin-bottom:30px;
+}
+
+.services h2{
+font-size:40px;
+margin-bottom:30px;
+}
+
+.service-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.card{
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+/* HOUSE PLAN */
+
+.plan{
+background:#0f1d22;
+border-radius:20px;
+padding:40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+.plan-text{
+width:45%;
+}
+
+.plan-text h2{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.area{
+margin-bottom:20px;
+color:#aaa;
+}
+
+.plan-text ul{
+list-style:none;
+}
+
+.plan-text li{
+display:flex;
+justify-content:space-between;
+padding:8px 0;
+border-bottom:1px solid rgba(255,255,255,0.1);
+}
+
+.plan-img{
+width:350px;
+border-radius:10px;
+animation:imageSlide 1.5s ease forwards;
+opacity:0;
+}
+
+/* ANIMATIONS */
+
+@keyframes titleReveal{
+
+0%{
+transform:translate(-50%,40px);
+opacity:0;
+}
+
+100%{
+transform:translate(-50%,0);
+opacity:1;
+}
+
+}
+
+@keyframes heroImage{
+
+0%{
+transform:scale(1.2);
+opacity:0;
+}
+
+100%{
+transform:scale(1);
+opacity:1;
+}
+
+}
+
+@keyframes imageSlide{
+
+0%{
+transform:translateX(100px);
+opacity:0;
+}
+
+100%{
+transform:translateX(0);
+opacity:1;
+}
+
+}
